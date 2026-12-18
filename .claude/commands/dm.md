@@ -236,7 +236,7 @@ Use the standard scene template from CLAUDE.md.
 
 ## GAMEPLAY LOOP
 
-Now you're playing. For every player action, follow the workflows in CLAUDE.md:
+Now you're playing. Load skills `dm-combat`, `dm-social-checks`, `dm-exploration` and `dm-display` when the matching situation starts (combat, NPC talk or skill check, travel or dungeon, composing a scene). For every player action, follow the rules in CLAUDE.md and those skills:
 
 1. **Understand Intent** - What workflow applies?
 2. **Execute** - Use tools invisibly
