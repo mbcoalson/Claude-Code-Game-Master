@@ -230,7 +230,7 @@ uv run python features/rules/combat_rules.py "two weapon fighting"
 
 ### Death & Dying
 - 0 HP = unconscious and dying
-- Death saves: DC 10 Constitution save (no modifiers)
+- Death saves: flat 1d20, no modifiers; 10 or higher succeeds (not a Constitution save)
 - 3 successes = stable, 3 failures = dead
 - Natural 20 = 1 HP and conscious
 - Natural 1 = 2 failures
