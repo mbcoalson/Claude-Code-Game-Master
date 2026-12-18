@@ -11,7 +11,7 @@ Quick assign: `AC 13, HP 15, Attack +3, Damage 1d6+1`
 
 ### "Player at 0 HP!"
 - Character falls unconscious, start death saves
-- DC 10 Constitution save each turn
+- Death save each turn: roll 1d20 with no modifier; 10 or higher succeeds
 - 3 successes = stabilized, 3 failures = death
 - Nat 20 = regain 1 HP, Nat 1 = 2 failures
 
